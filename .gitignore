@@ -1,0 +1,12 @@
+# Binaries and test artifacts
+devca
+devca-*
+*.cer
+*.crt
+*.key
+/dist/
+
+.vscode/
+
+# Rust build directory
+/target/
